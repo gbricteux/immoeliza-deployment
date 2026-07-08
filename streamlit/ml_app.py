@@ -53,7 +53,7 @@ if model:
                                             'West vlaanderen', 'Antwerp'], index = 0)
 
     # Type : ['Appartment', 'House']
-    property_type = st.selectbox("Property type :", ['House', 'Apartment'], index = 0)
+    property_type = st.selectbox("Property type :", ['House', 'Appartment'], index = 0)
 
     # Subtype : ['Duplex', 'Flat', 'FlatStudio', 'House', 'MixedBuilding', 'GroundFloor', 'Villa',
     #            'Penthouse', 'Loft', 'Triplex', 'MasterHouse', 'Bungalow', 'Chalet', 'Cottage', 'Mansion']
