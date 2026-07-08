@@ -10,13 +10,13 @@ st.set_page_config(page_title="Immo Eliza - Price predictor", layout="centered")
 
 def load_model():
     '''
-    Loads machine learning model, one_hot_encoder and x_scaler located in model folder.
+    Loads machine learning model, one_hot_encoder, x_scaler and y_scaler located in model folder.
     '''
     try:
-        model = joblib.load('./models/xgboost_regressor.pkl')
-        encoder = joblib.load('./models/one_hot_encoder.pkl')
-        x_scaler = joblib.load('./models/x_scaler.pkl')
-        y_scaler = joblib.load('./models/y_scaler.pkl')
+        model = joblib.load('./streamlit/models/xgboost_regressor.pkl')
+        encoder = joblib.load('./streamlit/models/one_hot_encoder.pkl')
+        x_scaler = joblib.load('./streamlit/models/x_scaler.pkl')
+        y_scaler = joblib.load('./streamlit/models/y_scaler.pkl')
         return [model, encoder, x_scaler, y_scaler]
     except FileNotFoundError:
         st.error("Error: models not found. Please make sure it's in the models directory.")
